@@ -1,19 +1,32 @@
-## Dependencies
+### Dependencies
 
-In addition to [git](https://git-scm.com), [NodeJs and npm](https://nodejs.org), 
-[Sapo](https://github.com/dreossi/sapo) dependencies must also be satisfied.
+In addition to [git](https://git-scm.com) and [NodeJs](https://nodejs.org), [Sapo](https://github.com/dreossi/sapo) dependencies must also be satisfied.
 
-When these dependencies are met, you can download and compile webSapo by issuing the following shell commands:
-```
-#download the source code
+### Downloading the source code
+
+The source code of webSapo's last version can be downloaded from its git repository by issuing the following shell command:
+
+```shell
+# download the source code
 git clone --recurse-submodules https://github.com/LucaDorigo/webSapo
+```
 
-#enter the source directory
+Above command also downloads Sapo source code and creates a new directory in the execution path named `webSapo`.
+
+<img src="images/cloning.svg" alt="Shell cloning" style="zoom:75%;" />
+
+
+
+### Building webSapo
+
+Once the source code has been downloaded, the webSapo and the Sapo standalone application ba be built by using the following shell commands:
+
+```shell
+# enter the source directory
 cd webSapo
 
-#install dependencies
-(npm install && cd client && npm install && npm run git-info)
-
-#build Sapo
-(cd sapoCore && cmake . && make)
+# download dependencies and build webSapo and sapo
+npm run build
 ```
+
+<img src="images/building.svg" alt="Building screencast" style="zoom:75%;" />
