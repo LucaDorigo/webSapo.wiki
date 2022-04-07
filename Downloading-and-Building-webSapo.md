@@ -11,22 +11,22 @@ The source code of webSapo's last version can be downloaded from its git reposit
 git clone --recurse-submodules https://github.com/LucaDorigo/webSapo
 ```
 
-Above command also downloads Sapo source code and creates a new directory in the execution path named `webSapo`.
+The above command also downloads Sapo source code and creates a new directory in the execution path named `webSapo`.
 
-<img src="images/cloning.svg" alt="Shell cloning" style="zoom:75%;" />
+[[/images/cloning.svg | Shell cloning]]
 
 
 
 ### Building webSapo
 
-Once the source code has been downloaded, the webSapo and the Sapo standalone application ba be built by using the following shell commands:
+Once the source code has been downloaded, the webSapo and the Sapo standalone application be built by using the following shell commands:
 
 ```shell
 # enter the source directory
 cd webSapo
 
-# download dependencies and build webSapo and sapo
+# download dependencies and build webSapo and Sapo
 npm run build
 ```
 
-<img src="images/building.svg" alt="Building screencast" style="zoom:75%;" />
+[[/images/building.svg | Building screencast]]
