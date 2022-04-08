@@ -29,4 +29,5 @@ cd webSapo
 npm run build
 ```
 
-<img src="images/building.svg" alt="Building screencast" style="zoom:75%;" />
+This process may take several minutes.
+
