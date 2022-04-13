@@ -19,7 +19,7 @@ The above command also downloads Sapo source code and creates a new directory in
 
 ### Building webSapo
 
-Once the source code has been downloaded, the webSapo and the Sapo standalone application be built by using the following shell commands:
+Once the source code has been downloaded, the webSapo and the Sapo standalone application can be built by using the following shell commands:
 
 ```shell
 # enter the source directory
