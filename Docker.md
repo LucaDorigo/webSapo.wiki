@@ -1,4 +1,6 @@
-WebSapo can be executed in a docker container. In order to build the docker image, use the following command:
+WebSapo can be executed in a docker container. In this case, Sapo requirements are not mandatory for the host since they will be satisfied in the docker image.
+
+In order to build the docker image, use the following command:
 ```sh
 npm run build:docker -- <NAME OF THE IMAGE>
 ```
