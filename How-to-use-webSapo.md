@@ -1,4 +1,4 @@
-The webSapo interface consists in a [header](###header) and a set of blocks for modeling the investigated system and setting the analysis parameters:
+The webSapo interface consists in a [header](###header) and a set of blocks for modelling the investigated system and setting the analysis parameters:
 
 - the **Variable & Dynamics Laws** block declares the system variables and their dynamics
 - the **Parameters & Constants** block specifies system parameters and constants and constrains their values
@@ -46,15 +46,15 @@ The button "*Directions and Initial set*" opens a new window that, initially, ex
 - the direction identifier that is a natural number associated with each direction
 - a text field that is devoted to the direction specification and, by definition, must be filled by an expression linear in the system variables
 - a relation selector which can be set to either ">=", "<=", "=", or "in".
-- the direction boundaries which constraint the values of the initial set over the corresponding direction
+- the direction boundaries that constraint the values of the initial set over the corresponding direction
 
 ![Directions & Initial Set](images/directions.png)
 
-For instance, in the above figure, we defined three directions, i.e., *s*, *i*, and *r*. The parallelotope edges will be parallel to the Cartesian axes defined by the variables *s*, *i*, and *r*. The directions selectors and the boundaries define the initial set to be ![formula](https://render.githubusercontent.com/render/math?math=\{(s, i, r)\,|\, s \in [0.2, 0.3] \land i \in [0.001, 0.1] \land r \in [0.7, 0.8]\}).
+For instance, in the above figure, we defined three directions, i.e., *s*, *i*, and *r*. The parallelotope edges will be parallel to the Cartesian axes defined by the variables *s*, *i*, and *r*. The directions selectors and the boundaries define the initial set to be <img src="https://render.githubusercontent.com/render/math?math=\{(s, i, r)\,|\, s \in [0.2, 0.3] \land i \in [0.001, 0.1] \land r \in [0.7, 0.8]\}">.
 
 #### The "_Template_" button
 
-The button "_Directions and Initial set_" opens a new window in which the axes of each bundle parallelotope can be set. By default, the directions are distributed over the bundle parallelotopes in groups of $n$ where $n$ is the number of the system variables.  TIf users want to define a parallelotope using specific directions, they must specify a template. This is done by selecting $n$ different direction identifiers in a row.
+The button "_Directions and Initial set_" opens a new window in which the axes of each bundle parallelotope can be set. By default, the directions are distributed over the bundle parallelotopes in groups of *n* where *n* is the number of the system variables.  If users want to define a parallelotope using specific directions, they must specify a template. This is done by selecting $n$ different direction identifiers in a row.
 
 <img src="images/templates.png" alt="Template" style="zoom: 50%;" />
 
@@ -64,7 +64,7 @@ The button "_Directions and Initial set_" opens a new window in which the axes o
 
 This block sets the number of epochs to be produced during the reachability analysis (*"Reachability steps"*) and the maximum length of the parallelotope edges involved in bundles ("*Max bundle magnitude*"). 
 
-Whenever the length of a parallelotope edge passes the maximum admitted length, the parallelotope is automatically split in two parallelotopes to preserve the constraint on the lengths. 
+Whenever the length of a parallelotope edge passes the maximum admitted length, the parallelotope is automatically split into two parallelotopes to preserve the constraint on the lengths. 
 
 The parameter specified in this block is also used during the synthesis analysis.
 
@@ -83,6 +83,6 @@ After pressing the button "_Plot_" a new window appears. On the left, users see 
 - select whether to represent the reachability set or the parameter set if available
 - decide between a 2D or a 3D plot
 - choose between a video of the trajectories or a non-time-dependent representation of the reachability set ![Video](images/reachability_video.png)
-- represent in different colours splitted parameter sets and the corresponding reachability sets (only if synthesis analysis required splits) ![3D Parameter representation](images/3Dparameters.png)
-- Filter the splitted parameter sets to be plotted (only if synthesis analysis required splits) ![Plot of the filtered parameter set](images/3Dparameters_filtered.png) ![2D plot of the reachability set](images/reachability_filtered.png)
+- represent in different colours split parameter sets and the corresponding reachability sets (only if synthesis analysis required splits) ![3D Parameter representation](images/3Dparameters.png)
+- Filter the split parameter sets to be plotted (only if synthesis analysis required splits) ![Plot of the filtered parameter set](images/3Dparameters_filtered.png) ![2D plot of the reachability set](images/reachability_filtered.png)
 - the variables to be used as plots axes
